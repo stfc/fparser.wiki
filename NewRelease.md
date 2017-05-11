@@ -1,6 +1,6 @@
-** Guidelines for a new PSyclone Release
+# Guidelines for a new fparser release
 
- 1. Create a "new api" Issue.
+ 1. Create a "new api x.y.z" issue.
  2. Make sure you have the latest version of the master branch (clone or checkout master and pull).
  3. Ensure master is frozen.
  4. Update the version number in the documentation (`conf.py`). Commit
