@@ -11,3 +11,17 @@
 9. Check documentation is up-to-date if new functionality has been added in the issue
 
 Note, we will require all tests to pass or xfail, for all new changes to be covered and all changes to conform to pep8 and pylint. However, in the short term we need to fix some failing tests and learn how to integrate pep8 and pylint testing.
+
+# Merging a branch to master
+
+Once a pull-request has passed code review, the code reviewer should merge the associated branch onto master:
+
+1. Check-out the most recent version of the branch
+2. Check that all tests pass in this version (sanity check)
+3. Check that the documentation builds in this version (sanity check)
+4. Update the changelog in the top-level directory (using the text describing the Issue)
+5. Commit these changes and push branch to github
+6. On the pull-request page on github, request the branch be merged to master
+7. Checkout the latest master branch and check that all tests still pass
+8. Delete the original branch
+9. Close the associated issue
