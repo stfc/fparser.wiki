@@ -1,8 +1,8 @@
 # Reviewing guidelines
 
-1. Check all tests pass (done automatically)
-2. Check all modified/new code is covered (done automatically)
-3. Check all modified/new code conforms to pep8 (done automatically)
+1. Check all tests pass (done automatically by travis)
+2. Check all modified/new code is covered (coveralls runs automatically but you still need to check)
+3. Check all modified/new code conforms to pep8 (landscape runs automatically but you still need to check)
 4. Check all modified/new code conforms to pylint
 5. Check that any x-failing tests are unaffected by the current issue
 6. Check documentation builds correctly
