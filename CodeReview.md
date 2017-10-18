@@ -8,10 +8,9 @@
 6. Check all modified/new code conforms to pep8 (landscape runs automatically but you still need to check)
 7. Check all modified/new code conforms to pylint
 8. Check that any x-failing tests are unaffected by the current issue
-9. Check documentation builds correctly
-10. Check documentation is up-to-date if new functionality has been added in the issue
-
-Note, we will require all tests to pass or xfail, for all new changes to be covered and all changes to conform to pep8 and pylint. However, in the short term we need to fix some failing tests and learn how to integrate pep8 and pylint testing.
+9. Check that any modified tests do not use nose functionality (e.g. replace `assert_equal` with just `assert`)
+10. Check documentation builds correctly
+11. Check documentation is up-to-date if new functionality has been added in the issue
 
 # Merging a branch to master
 
