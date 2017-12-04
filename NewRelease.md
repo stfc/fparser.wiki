@@ -7,7 +7,7 @@
  5. Update the changelog file (`CHANGELOG.md`). Commit.
  6. Update the version number in `setup.py`. Commit
  7. Push changes to origin (`git push`)
- 8. Create a new tagged copy using (`git -a tag x.y.z`) where x.y.z is the new version number
+ 8. Create a new tagged copy using (`git tag -a x.y.z`) where x.y.z is the new version number
  9. Push new tag to origin (`git push --tags`)
  10. Check GitHub has created a new release.
  11. Check read-the-docs documentation has updated.
