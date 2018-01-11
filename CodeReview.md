@@ -1,16 +1,27 @@
+# Requesting a review
+
+Once a pull request (PR) is ready for review, it should be given the "ready for review" label and a review requested
+from one or more persons. (Only one review need actually be performed though.)
+
 # Reviewing guidelines
 
-1. Check that branch is up-to-date with master (the pull request should report that the branch can be "merged automatically"). If not, return to developer for them to bring it up-to-date.
-2. Check all tests pass (done automatically by travis)
-3. Use the "Files changed" tab on the pull request to review all code changes. Check that all code modifications are as pythonic as possible, easy to understand and that the code is correct. Comments and requests for changes may be made in-line on the "Files changed" tab. This makes it easier for the developer to see which part of the code is being discussed.
-4. Check that the interface to any new/modified routine/method is fully documented using Sphinx markup (see [[InterfaceMarkup]]).
-5. Check all modified/new code is covered (coveralls runs automatically but you still need to check)
-6. Check all modified/new code conforms to pep8 (landscape runs automatically but you still need to check)
-7. Check all modified/new code conforms to pylint
-8. Check that any x-failing tests are unaffected by the current issue
-9. Check that any modified tests do not use nose functionality (e.g. replace `assert_equal` with just `assert`)
-10. Check documentation builds correctly
-11. Check documentation is up-to-date if new functionality has been added in the issue
+1. Give the pull request the "under review" label instead of the "ready for review" to prevent race conditions!
+2. Check that branch is up-to-date with master (the pull request should report that the branch can be "merged automatically"). If not, return to developer for them to bring it up-to-date.
+3. Check all tests pass (done automatically by travis)
+4. Use the "Files changed" tab on the pull request to review all code changes. Check that all code modifications are as pythonic as possible, easy to understand and that the code is correct. Comments and requests for changes may be made in-line on the "Files changed" tab. This makes it easier for the developer to see which part of the code is being discussed.
+5. Check that the interface to any new/modified routine/method is fully documented using Sphinx markup (see [[InterfaceMarkup]]).
+6. Check all modified/new code is covered (coveralls runs automatically but you still need to check)
+7. Check all modified/new code conforms to pep8 (landscape runs automatically but you still need to check)
+8. Check all modified/new code conforms to pylint
+9. Check that any x-failing tests are unaffected by the current issue
+10. Check that any modified tests do not use nose functionality (e.g. replace `assert_equal` with just `assert`)
+11. Check documentation builds correctly
+12. Check documentation is up-to-date if new functionality has been added in the issue
+
+Once the review is complete there are two options:
+
+1. If the reviewer is happy with the pull request then they can proceed to merge the branch onto master (see below)
+2. If the reviewer is requesting changes, then the "under review" label on the PR should be replaced by "reviewed with actions" and it is then up to the original developer to address the reviewer's concerns.
 
 # Merging a branch to master
 
