@@ -5,11 +5,12 @@
  3. Ensure master is frozen.
  4. Update the version number in the documentation (`conf.py`). Commit
  5. Update the changelog file (`CHANGELOG.md`). Commit.
- 6. Update the version number in `setup.py`. Commit
- 7. Push changes to origin (`git push`)
- 8. Create a new tagged copy using (`git tag -a x.y.z`) where x.y.z is the new version number
- 9. Push new tag to origin (`git push --tags`)
- 10. Check GitHub has created a new release.
- 11. Check read-the-docs documentation has updated.
- 12. Check the new pypi release has been created (`sudo pip install fparser --update`)
- 13. Close issue
+ 6. Update the 'News' section of the README.md. Commit.
+ 7. Update the version number in `setup.py`. Commit
+ 8. Push changes to origin (`git push`)
+ 9. Create a new tagged copy using (`git tag -a x.y.z`) where x.y.z is the new version number
+ 10. Push new tag to origin (`git push --tags`)
+ 11. Check GitHub has created a new release.
+ 12. Check read-the-docs documentation has updated.
+ 13. Check the new pypi release has been created (`sudo pip install fparser --update`)
+ 14. Close issue
