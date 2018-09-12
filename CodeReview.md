@@ -10,13 +10,14 @@ from one or more persons. (Only one review need actually be performed though.)
 3. Check all tests pass (done automatically by travis)
 4. Use the "Files changed" tab on the pull request to review all code changes. Check that all code modifications are as pythonic as possible, easy to understand and that the code is correct. Comments and requests for changes may be made in-line on the "Files changed" tab. This makes it easier for the developer to see which part of the code is being discussed.
 5. Check that the interface to any new/modified routine/method is fully documented using Sphinx markup (see [[InterfaceMarkup]]).
-6. Check all modified/new code is covered (coveralls runs automatically but you still need to check)
-7. Check all modified/new code conforms to pep8 (landscape runs automatically but you still need to check)
-8. Check all modified/new code conforms to pylint
-9. Check that any x-failing tests are unaffected by the current issue
-10. Check that any modified tests do not use nose functionality (e.g. replace `assert_equal` with just `assert`)
-11. Check documentation builds correctly
-12. Check documentation is up-to-date if new functionality has been added in the issue
+6. If changes have been made to one or more implementation(s) of the fparser2 fortran2003 rules then, 1) check that the associated tests from the test_fortran2003.py file have been moved into a separate file in the fortran2003 subdirectory following the naming convention (test_<rule_name>_<rule_number>.py) and 2) ensure that the implementation of the rule(s) fully support(s) the Fortran2003 standard definition (by checking it with the standards document referenced in the documentation).
+7. Check all modified/new code is covered (coveralls runs automatically but you still need to check)
+8. Check all modified/new code conforms to pep8 (landscape runs automatically but you still need to check)
+9. Check all modified/new code conforms to pylint
+10. Check that any x-failing tests are unaffected by the current issue
+11. Check that any modified tests do not use nose functionality (e.g. replace `assert_equal` with just `assert`)
+12. Check documentation builds correctly
+13. Check documentation is up-to-date if new functionality has been added in the issue
 
 Once the review is complete there are two options:
 
