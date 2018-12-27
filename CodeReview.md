@@ -15,6 +15,7 @@ from one or more persons. (Only one review need actually be performed though.)
 8. Check all modified/new code conforms to pep8 (landscape runs automatically but you still need to check)
 9. Check all modified/new code conforms to pylint
 10. Check that any x-failing tests are unaffected by the current issue
+11. Check that any new or modified x-failing tests or TODO comments reference an issue.
 11. Check that any modified tests do not use nose functionality (e.g. replace `assert_equal` with just `assert`)
 12. Check documentation builds correctly
 13. Check documentation is up-to-date if new functionality has been added in the issue
