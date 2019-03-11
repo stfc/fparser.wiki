@@ -1,7 +1,7 @@
 # Requesting a review
 
 Once a pull request (PR) is ready for review, it should be given the "ready for review" label and a review requested
-from one or more persons. (Only one review need actually be performed though.)
+from one or more persons with permission to review. (Only one review need actually be performed though.). Please ensure that the PR follows the reviewing guidelines below as these guidelines are used by the reviewer to determine whether the PR can be merged to master. Once a PR has been reviewed it will either be merged to master or returned to the requester for changes with a "reviewed with actions" label and a comment referencing the PR proposer.
 
 # Reviewing guidelines
 
