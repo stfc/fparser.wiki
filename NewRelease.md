@@ -14,3 +14,22 @@
  12. Check read-the-docs documentation has updated.
  13. Check the new pypi release has been created (`sudo pip install fparser --update`)
  14. Close issue
+
+## Manually uploading a release to pypi
+
+In theory, pushing a tag to GitHub should automatically trigger Travis to publish a new
+release on pypi. In the event that this fails then this is what must be done...
+
+Make sure you have the latest versions of the necessary packages:
+
+    pip install --upgrade setuptools wheel twine
+
+Build the distribution:
+
+    cd fparser/
+    python3 setup.py sdist bdist_wheel
+
+Upload the version you've just built (replace the "0.0.11" below as appropriate). This will prompt for your PyPi credentials:
+
+    twine upload dist/fparser-0.0.11*
+
