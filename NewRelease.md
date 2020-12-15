@@ -11,14 +11,15 @@
  9. Create a new tagged copy using (`git tag -a x.y.z`) where x.y.z is the new version number
  10. Push new tag to origin (`git push --tags`)
  11. Check GitHub has created a new release.
- 12. Check read-the-docs documentation has updated.
- 13. Check the new pypi release has been created (`sudo pip install fparser --update`)
- 14. Close issue
+ 12. Push the new release to pypi (see section below)
+ 13. Check read-the-docs documentation has updated.
+ 14. Check the new pypi release has been created (`sudo pip install fparser --update`)
+ 15. Close issue
 
 ## Manually uploading a release to pypi
 
-In theory, pushing a tag to GitHub should automatically trigger Travis to publish a new
-release on pypi. In the event that this fails then this is what must be done...
+It may be possible to configure a GitHub Action to do this but for now it must be done manually.
+The steps are:
 
 Make sure you have the latest versions of the necessary packages:
 
