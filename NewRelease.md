@@ -3,7 +3,7 @@
  1. Create a "new api x.y.z" issue.
  2. Make sure you have the latest version of the master branch (clone or checkout master and pull).
  3. Ensure master is frozen.
- 4. Update the version number and copyright date in the documentation (`conf.py`) and license (`license.rst`). Commit
+ 4. Update the version number and copyright date in the documentation (`conf.py`) and license (`LICENSE`). Commit
  5. Update the changelog file (`CHANGELOG.md`). Commit.
  6. Update the 'News' section of the README.md. Commit.
  7. Update the version number in `setup.py`. Commit
