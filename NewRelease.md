@@ -1,5 +1,9 @@
 # Guidelines for a new fparser release
 
+The preferred way to do this is now to use GitHub's 'release' mechanism (https://github.com/stfc/fparser/releases).
+
+The old way of doing things is described below for reference:
+
  1. Create a "new api x.y.z" issue.
  2. Make sure you have the latest version of the master branch (clone or checkout master and pull).
  3. Ensure master is frozen.
@@ -30,7 +34,7 @@ Build the distribution:
     cd fparser/
     python3 setup.py sdist bdist_wheel
 
-Upload the version you've just built (replace the "0.0.11" below as appropriate). This will prompt for your PyPi credentials:
+Upload the version you've just built (replace the "0.0.15" below as appropriate). This will prompt for your PyPi credentials:
 
-    twine upload dist/fparser-0.0.11*
+    twine upload dist/fparser-0.0.15*
 
