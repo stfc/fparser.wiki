@@ -13,7 +13,7 @@ prior to any "Apply black changes" commit (since that is done automatically afte
 5. Check that the interface to any new/modified routine/method is fully documented using Sphinx markup (see [[InterfaceMarkup]]). Note, some markup rules are: 1) Markup associated with a class __init__ method should be put in the class docstring, 2) Documentation should be spell checked, and 3) Continued lines should have \\ at the end of them.
 6. If changes have been made to one or more implementation(s) of the fparser2 fortran2003 rules then, 1) check that the associated tests from the test_fortran2003.py file have been moved into a separate file in the fortran2003 subdirectory following the naming convention (test_<rule_name>_<rule_number>.py) and 2) ensure that the implementation of the rule(s) fully support(s) the Fortran2003 standard definition (by checking it with the standards document referenced in the documentation).
 7. Check all modified/new code is covered (CodeCov runs automatically but you still need to check)
-8. Code should be formatted following the Black style (this is done automatically by a GitHub Action once the unit tests have run).
+8. Code should be formatted following the [Black](https://black.readthedocs.io/) style (this is done automatically by a GitHub Action once the unit tests have run).
 9. Check all modified/new code conforms to `pylint`
 10. Check that any x-failing tests are unaffected by the current issue
 11. Check that any new or modified x-failing tests or TODO comments reference an Issue.
