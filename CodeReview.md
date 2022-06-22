@@ -7,13 +7,12 @@ from one or more people with permission to review. (Only one review need actuall
 
 1. Give the pull request the "under review" label instead of the "ready for review" to prevent race conditions!
 2. Check that branch is up-to-date with master (the pull request should report that the branch can be "merged automatically"). If not, return to developer for them to bring it up-to-date.
-3. Check all tests pass. This is done automatically by GitHub Actions but note that you will need to examine the status for the last commit
-prior to any "Apply black changes" commit (since that is done automatically after the developer has pushed changes).
+3. Check all tests pass. This is done automatically by GitHub Actions.
 4. Use the "Files changed" tab on the pull request to review all code changes. Check that all code modifications are as pythonic as possible, easy to understand and that the code is correct. Comments and requests for changes may be made in-line on the "Files changed" tab. This makes it easier for the developer to see which part of the code is being discussed.
 5. Check that the interface to any new/modified routine/method is fully documented using Sphinx markup (see [[InterfaceMarkup]]). Note, some markup rules are: 1) Markup associated with a class __init__ method should be put in the class docstring, 2) Documentation should be spell checked, and 3) Continued lines should have \\ at the end of them.
 6. If changes have been made to one or more implementation(s) of the fparser2 fortran2003 rules then, 1) check that the associated tests from the test_fortran2003.py file have been moved into a separate file in the fortran2003 subdirectory following the naming convention (test_<rule_name>_<rule_number>.py) and 2) ensure that the implementation of the rule(s) fully support(s) the Fortran2003 standard definition (by checking it with the standards document referenced in the documentation).
 7. Check all modified/new code is covered (CodeCov runs automatically but you still need to check)
-8. Code should be formatted following the [Black](https://black.readthedocs.io/) style (this is done automatically by a GitHub Action once the unit tests have run).
+8. Code should be formatted following the [Black](https://black.readthedocs.io/) style (this is checked automatically by a GitHub Action).
 9. Check all modified/new code conforms to `pylint`
 10. Check that any x-failing tests are unaffected by the current issue
 11. Check that any new or modified x-failing tests or TODO comments reference an Issue.
