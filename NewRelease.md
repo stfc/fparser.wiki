@@ -4,6 +4,8 @@ The preferred way to do this is now to use GitHub's 'release' mechanism (https:/
 Thanks to a GitHub action (configured in `.github/workflows/python_publish.yml`) this process should automatically
 result in the new release being [uploaded](https://pypi.org/project/fparser/) to the Python Package Index (pypi).
 
+Before doing this, please ensure that the 'news' section in the README.md is up-dated.
+
 ## Manually uploading a release to pypi
 
 Should the GitHub Action to upload the release fail, it must be done manually.
